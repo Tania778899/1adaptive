@@ -1,9 +1,9 @@
 @import "footer.css";
-@import "flat.css";
+@import "/flat.css";
 @import "header.css";
 @import "styles/offer.css";
 @import "styles/phone.css";
-@import "projects.css";
+@import "/projects.css";
 @import "styles/galery.css";
 
 html {
@@ -126,6 +126,7 @@ section:first-child{
     
   }
 }
+
 
 
 
