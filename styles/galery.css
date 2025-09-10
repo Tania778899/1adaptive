@@ -1,0 +1,21 @@
+.fullwidthimage {
+    position: relative;
+    width: 0 auto;
+    height: 717px;
+    
+    background: linear-gradient(
+      180deg, rgba(0, 0, 0, 0) 0,52%,
+      rgba(0, 0, 0, 0.4) 82.81%
+    );
+  }
+  .fullwidthimage__text {
+    position: absolute;
+    width: 443px;
+    height: 82px;
+    bottom: 60px;
+    left: 125px;
+    
+    font-size: 30px;
+    line-height: 41px;
+    color: #ffffff;
+  }

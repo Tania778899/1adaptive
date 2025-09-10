@@ -1,0 +1,140 @@
+@import "/styles/footer.css";
+@import "/styles/flat.css";
+@import "/styles/header.css";
+@import "/styles/offer.css";
+@import "/styles/phone.css";
+@import "/styles/projects.css";
+@import "/styles/galery.css";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Manrope", sans-serif;
+  width: 100%;
+  background: #fff;
+  letter-spacing: -0.03em;
+}
+
+h1, 
+h2, 
+h3 {
+  color: #121212;
+}
+h1 {
+  font-size: 60px;
+  font-weight: 600;
+  line-height: 60px;
+  text-align: left;
+}
+h2 {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 25px;
+  text-align: left;
+  text-transform: uppercase;
+}
+h3{
+  font-size: 30px;
+  line-height: 41px;
+}
+
+.container {
+  margin: 0 auto;
+  width: 1150px;
+  background: #ffffff;
+}
+section {
+  margin: auto;
+  padding-top: 150px ;
+}
+.section-long {
+  padding-bottom: 65px; 150
+}
+
+.container-black {
+  background-color: #000;
+  color: #ffffff;
+}
+.container-black h1,
+.container-black h2, 
+.container-black h3 {
+  color: #ffffff;
+}
+
+
+
+section:first-child{
+  margin-top: 0;
+  padding-top: 70px;
+}
+
+.section-black {
+  height: 1844px;
+  background-color: black;
+}
+
+.section-full {
+  background-image: url("../resourses/fullimage.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: 50%;
+  padding: 0;
+}
+.section-full {
+  width: 100%;
+}
+.section-nopad {
+  padding: 0;
+}
+@media  (max-width: 1199px) {
+  .container {
+    width: 100%;
+    padding-left: 17px;
+    padding-right: 15px;
+
+  }
+  section {
+    padding-top: 120px ;
+  }
+  h1 {
+    font-size: 50px;
+    line-height: 60px;
+  }
+  h2 {
+    font-size: 18px;
+
+  }
+} 
+@media (max-width: 767px) {
+  .container {
+    padding-left: 13px;
+    padding-right: 12px;
+
+  }
+  section {
+    
+    padding-top: 80px ;
+  }
+  h1 {
+    font-size: 30px;
+    line-height: 32px;
+  }
+  h2 {
+    font-size: 14px;
+    
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+

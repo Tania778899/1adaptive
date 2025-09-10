@@ -1,0 +1,23 @@
+.offers {
+    margin-top: 34px;
+  }
+  
+  .offers .offer {
+    margin-top: 60px;
+  }
+  
+  .offers :first-child {
+    margin-top: 0;
+  }
+  
+  .offer__image {
+    width: 1150px;
+    height: 270px;
+    margin-bottom: 15px ;
+  }
+  .offer__title {
+    margin-bottom: 60px;
+    font-weight: 400;
+    font-size: 30px;
+    color: #ffffff;
+  }

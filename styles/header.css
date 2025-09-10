@@ -1,0 +1,23 @@
+header {
+    padding: 32.82px 127px 0 125px;
+  }
+  .nav {
+    float: right;
+  }
+  .nav__link {
+    margin-left: 60px;
+    line-height: 24px;
+  
+    
+    font-weight: 400;
+    font-size: 18px;
+    text-transform: uppercase;
+    color: #121212;
+    text-decoration: none;
+  }
+  
+  .nav__link:hover {
+    color: #121212 ;
+    opacity: 0.5;
+    text-decoration: underline;
+  }
