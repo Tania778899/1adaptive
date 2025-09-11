@@ -3,7 +3,7 @@
 @import "header.css";
 @import "offer.css";
 @import "phone.css";
-@import url("projects.css");
+@import "projects.css";
 @import "galery.css";
 
 html {
@@ -126,6 +126,7 @@ section:first-child{
     
   }
 }
+
 
 
 
